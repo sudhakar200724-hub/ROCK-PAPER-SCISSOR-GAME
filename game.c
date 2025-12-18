@@ -9,27 +9,27 @@ int main() {
     
     printf("=== ROCK PAPER SCISSORS GAME ===\n\n");
     
-    // Seed random number generator
+    
     srand(time(0));
     
     do {
-        // Display choices
+        
         printf("\n1. Rock\n");
         printf("2. Paper\n");
         printf("3. Scissors\n");
         printf("Enter your choice (1-3): ");
         scanf("%d", &player);
         
-        // Validate input
+
         if(player < 1 || player > 3) {
             printf("Invalid choice! Please enter 1, 2, or 3.\n");
             continue;
         }
         
-        // Computer choice (1-3)
+        
         computer = rand() % 3 + 1;
         
-        // Show choices
+        
         printf("\nYou chose: ");
         if(player == 1) printf("Rock");
         else if(player == 2) printf("Paper");
@@ -40,7 +40,7 @@ int main() {
         else if(computer == 2) printf("Paper");
         else printf("Scissors");
         
-        // Determine winner
+        
         printf("\n\n");
         if(player == computer) {
             printf("It's a TIE!\n");
@@ -56,16 +56,16 @@ int main() {
             computerScore++;
         }
         
-        // Show scores
+        
         printf("\nScore -> You: %d, Computer: %d\n", playerScore, computerScore);
         
-        // Play again?
+        
         printf("\nPlay again? (y/n): ");
         scanf(" %c", &playAgain);
         
     } while(playAgain == 'y' || playAgain == 'Y');
     
-    // Final result
+    
     printf("\n=== GAME OVER ===\n");
     printf("Final Score -> You: %d, Computer: %d\n", playerScore, computerScore);
     
@@ -80,4 +80,5 @@ int main() {
     }
     
     return 0;
+
 }
